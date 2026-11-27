@@ -1,0 +1,24 @@
+name: smart_search_filter_kit
+description: >-
+  Bangla-digit-safe debounced search engine, persistent recent searches,
+  1-tap date-range filter chips, and Material 3 sort sheet for Flutter
+  (EN/Bangla).
+version: 0.1.0
+repository: https://github.com/Keshab1997/smart_search_filter_kit
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
